@@ -1,0 +1,21 @@
+{
+  "name": "SPCMode - Scroll. Push. Conquer.",
+  "short_name": "SPCMode",
+  "description": "An app that gamifies your screen time, requiring push-ups to unlock scrolling on short-video platforms.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#2E3A40",
+  "theme_color": "#2E3A40",
+  "icons": [
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

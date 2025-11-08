@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "1",
+      "description": "A person doing a backflip on a skateboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1600355467778-3523801d949f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxza2F0ZWJvYXJkaW5nJTIwdHJpY2t8ZW58MHx8fHwxNzYyNTMyNTkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "skateboarding trick"
+    },
+    {
+      "id": "2",
+      "description": "A chef expertly flipping a pancake in a sunlit kitchen.",
+      "imageUrl": "https://images.unsplash.com/photo-1528712306091-ed0763094c98?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb29raW5nJTIwZm9vZHxlbnwwfHx8fDE3NjI1OTgxOTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking food"
+    },
+    {
+      "id": "3",
+      "description": "A golden retriever puppy chasing a ball in a green park.",
+      "imageUrl": "https://images.unsplash.com/photo-1593620659530-7f98c53de278?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjdXRlJTIwZG9nfGVufDB8fHx8MTc2MjU1MzM1M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cute dog"
+    },
+    {
+      "id": "4",
+      "description": "A fast-motion video of clouds moving across a mountain range.",
+      "imageUrl": "https://images.unsplash.com/photo-1582603657995-238f7cfd29f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxtb3VudGFpbiUyMHRpbWVsYXBzZXxlbnwwfHx8fDE3NjI2MDc5MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mountain timelapse"
+    },
+    {
+      "id": "5",
+      "description": "A street artist spray-painting a vibrant mural on a brick wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1583225238311-0278ade1070d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHJlZXQlMjBhcnR8ZW58MHx8fHwxNzYyNTExMzY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street art"
+    },
+    {
+      "id": "6",
+      "description": "A person unboxing a new tech gadget with excitement.",
+      "imageUrl": "https://images.unsplash.com/photo-1618667160528-003f8a41eb70?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHx0ZWNoJTIwdW5ib3hpbmd8ZW58MHx8fHwxNzYyNjA3OTM2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech unboxing"
+    }
+  ]
+}
